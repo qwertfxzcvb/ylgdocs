@@ -4,6 +4,13 @@
 
 <ContributionHeatmap />
 
+## 2026-11-24
+
+### 📝 文档更新
+- 「官网使用」改为[官网入门](/guide/website)，补充官网功能总览和邮件通知说明。
+- 新增[个人中心](/website/profile)、[玩家社区](/website/forum)、[消息中心](/website/messages)、[问题反馈](/website/feedback)、[处罚记录与申诉](/website/bans)教程。
+- [皮肤站](/guide/skin)补充皮肤库、排行榜、关注作者、打赏和下载中心。
+
 ## 2026-11-23
 
 ### 📝 文档更新

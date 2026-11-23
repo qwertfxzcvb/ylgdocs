@@ -298,11 +298,9 @@ export default defineConfig({
         collapsed: true,
         items: [
           { text: '入服教程', link: '/guide/join' },
-          { text: '官网使用', link: '/guide/website' },
           { text: '服务器菜单', link: '/guide/menu' },
           { text: '服务器规则', link: '/guide/rules' },
           { text: '客户端推荐', link: '/guide/client' },
-          { text: '皮肤站', link: '/guide/skin' },
           {
             text: '推荐 MOD',
             collapsed: true,
@@ -314,13 +312,25 @@ export default defineConfig({
         ]
       },
       {
-        text: '账号相关',
+        text: '官网与社区',
         collapsed: true,
         items: [
-          { text: '注册账号', link: '/account/register' },
-          // { text: '绑定邮箱', link: '/account/bindemail' },
-          { text: '绑定QQ', link: '/account/bindqq' },
+          { text: '官网入门', link: '/guide/website' },
+          { text: '个人中心', link: '/website/profile' },
+          { text: '玩家社区', link: '/website/forum' },
+          { text: '消息中心', link: '/website/messages' },
+          { text: '问题反馈', link: '/website/feedback' },
+          { text: '处罚记录与申诉', link: '/website/bans' },
+          { text: '皮肤站', link: '/guide/skin' },
+        ]
+      },
+      {
+        text: '游戏账号',
+        collapsed: true,
+        items: [
+          { text: '游戏内注册与登录', link: '/account/register' },
           { text: '重置密码', link: '/account/resetpassword' },
+          { text: '绑定QQ', link: '/account/bindqq' },
         ]
       },
       {
