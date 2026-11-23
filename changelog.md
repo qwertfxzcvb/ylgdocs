@@ -4,6 +4,12 @@
 
 <ContributionHeatmap />
 
+## 2026-11-23
+
+### 📝 文档更新
+- 新增[奈落](/linsmagic/atlas/guide/naraku)指南：萤石折跃门的开启方式、十个大群系与专属进度。
+- [次元枢纽传送单元](/linsmagic/atlas/guide/hub)补充失落废墟都市。
+
 ## 2026-11-12
 
 ### 📝 文档更新

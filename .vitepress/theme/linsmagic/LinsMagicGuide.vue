@@ -11,7 +11,8 @@ const guides = [
   { id: 'guild', title: '公会', icon: 'item/shield', detail: '创建、加入与公会排名。' },
   { id: 'special', title: '特殊事件指南', icon: 'item/bell', detail: '精英怪及服务器事件。' },
   { id: 'night', title: '特殊夜晚指南', icon: 'item/nether_star', detail: '各类特殊夜晚的触发与效果。' },
-  { id: 'mineral', title: '工业矿机组指南', icon: 'block/basalt_side', detail: '搭建、燃料、探针与矿砂存储。' }
+  { id: 'mineral', title: '工业矿机组指南', icon: 'block/basalt_side', detail: '搭建、燃料、探针与矿砂存储。' },
+  { id: 'naraku', title: '奈落', icon: 'block/crying_obsidian', detail: '萤石折跃门、十个大群系与专属进度。' }
 ]
 
 const systems = [
