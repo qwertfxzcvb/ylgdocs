@@ -6,7 +6,7 @@ hero:
   text: "烟翎阁服务器教程"
   tagline: 简单易懂，快速上手，让每位玩家都能畅玩服务器
   image:
-    src: /logo.png
+    src: /logo.webp
     alt: 烟翎阁
   actions:
     - theme: brand

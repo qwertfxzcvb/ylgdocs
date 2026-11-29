@@ -140,8 +140,7 @@ export default defineConfig({
       inLanguage: 'zh-CN',
       publisher: { '@id': 'https://www.ylg.net.cn/#org' },
       isPartOf: { '@id': 'https://www.ylg.net.cn/#website' }
-    })],
-    ['link', { rel: 'stylesheet', href: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css' }]
+    })]
   ],
   themeConfig: {
     wordCounts,
