@@ -4,14 +4,16 @@
 
 ## 工具
 
-### [LinsMagic 材料计算器](https://lins.dnteam.top/)
+### [LinChiMCMod 辅助模组](/guide/suggestedmods/LinChiMCMod)
 
-由玩家 wpsdql888 制作的材料计算工具：
+由玩家 wpsdql888 制作的魔法辅助模组，配套提供在线材料计算器：
 
 - 可同时添加多件目标物品并填写数量，一次算出全部所需材料
 - 汇总所有基础材料的数量（按「组 + 个」显示）及获取途径
 - 列出从基础材料到目标物品的全部合成步骤
 - 可选择将原版物品继续拆解为更基础的材料
+
+计算器的使用方法、模组的下载与安装，详见 [LinChiMCMod](/guide/suggestedmods/LinChiMCMod) 页面。
 
 ## 简介
 Lin's Magic 是服务器自主研发的大型玩法插件，将 **魔法、工业与自动化** 内容相结合，提供丰富的生存发展路线与玩法系统。

@@ -304,6 +304,7 @@ export default defineConfig({
             text: '推荐 MOD',
             collapsed: true,
             items: [
+              { text: 'LinChiMCMod', link: '/guide/suggestedmods/LinChiMCMod' },
               { text: 'Replay Mod', link: '/guide/suggestedmods/replaymod' },
               { text: 'Simple Voice Chat', link: '/guide/suggestedmods/simplevoicechat' },
             ]
