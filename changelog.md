@@ -4,6 +4,12 @@
 
 <ContributionHeatmap />
 
+## 2026-12-12
+
+### 📝 文档更新
+- [应用能源](/linsmagic/atlas/tutorials/systems/applied-energistics#s-bus)补充总线朝向、机器送料与区块加载条件，修正百科中陨晶体的吸能说明。
+- [自动合成](/linsmagic/atlas/tutorials/systems/ae-autocrafting#s-order)补充取消任务时各类材料的退还方式。
+
 ## 2026-11-24
 
 ### 📝 文档更新

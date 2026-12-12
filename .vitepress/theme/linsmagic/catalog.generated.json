@@ -41,9 +41,10 @@
       "category": "功能性工具",
       "group": "tools",
       "icon": "item/book",
-      "description": "右键打开魔法知识大典",
+      "description": "一本厚重的旧羊皮书籍，散发着玄奥的气息",
       "details": [
-        "右键打开魔法知识大典"
+        "一本厚重的旧羊皮书籍，散发着玄奥的气息",
+        "右键点击：打开魔法知识大典"
       ],
       "obtain": "由原版书本进行无序仪式转化",
       "enchantments": [],
@@ -5806,7 +5807,8 @@
         "├ 上下(相对容器轴): [哭泣的黑曜石]",
         "├ 一侧: [箱子] (放入材料)",
         "└ 相对侧: [木桶] (收取产物)",
-        "└ 每次触发按比例消耗：63圆石+4金锭+4骨块+1远古残骸 → 10远古碎块+3金锭+8金粒+5煤炭+12石头"
+        "└ 每次触发按比例消耗：63圆石+4金锭+4骨块+1远古残骸 → 10远古碎块+3金锭+8金粒+5煤炭+12石头",
+        "└ 材料不足时按配比烧掉箱内现有材料，不产出"
       ],
       "obtain": "配方合成",
       "enchantments": [],
@@ -9587,9 +9589,10 @@
       "category": "武器",
       "group": "weapons",
       "icon": "item/trident",
-      "description": "魔镜意象提取物",
+      "description": "海神波塞冬的三叉戟怒意",
       "details": [
-        "魔镜意象提取物"
+        "海神波塞冬的三叉戟怒意",
+        "✦ 魔镜意象提取物 ✦"
       ],
       "obtain": "魔镜合成",
       "enchantments": [],
@@ -9603,9 +9606,10 @@
       "category": "高级材料",
       "group": "advanced",
       "icon": "item/heart_of_the_sea",
-      "description": "魔镜意象提取物",
+      "description": "深海之力凝聚的渊海精华",
       "details": [
-        "魔镜意象提取物"
+        "深海之力凝聚的渊海精华",
+        "✦ 魔镜意象提取物 ✦"
       ],
       "obtain": "魔镜合成",
       "enchantments": [],
@@ -23792,9 +23796,10 @@
       "category": "顶级材料",
       "group": "ultimate",
       "icon": "item/dragon_head",
-      "description": "魔镜意象提取物",
+      "description": "末影龙残留在灵魂中的终焉龙魂",
       "details": [
-        "魔镜意象提取物"
+        "末影龙残留在灵魂中的终焉龙魂",
+        "✦ 魔镜意象提取物 ✦"
       ],
       "obtain": "魔镜合成",
       "enchantments": [],
@@ -27436,6 +27441,538 @@
       "href": "/linsmagic/atlas/materials/advanced/i-009b0e3a65ba"
     },
     {
+      "id": "繁星粒子模板-圆圈",
+      "name": "繁星粒子模板-圆圈",
+      "kind": "material",
+      "category": "高级材料",
+      "group": "advanced",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "在 浩瀚组装台 4×4 材料区摆出 圆环 构型合成",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/advanced/i-a62c3491fa34"
+    },
+    {
+      "id": "繁星粒子模板-矩形",
+      "name": "繁星粒子模板-矩形",
+      "kind": "material",
+      "category": "高级材料",
+      "group": "advanced",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "在 浩瀚组装台 4×4 材料区摆出 方形 构型合成",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/advanced/i-4cca368855d5"
+    },
+    {
+      "id": "繁星粒子模板-十字",
+      "name": "繁星粒子模板-十字",
+      "kind": "material",
+      "category": "高级材料",
+      "group": "advanced",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "在 浩瀚组装台 4×4 材料区摆出 十字 构型合成",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/advanced/i-ea33e170919b"
+    },
+    {
+      "id": "繁星粒子模板-圆点",
+      "name": "繁星粒子模板-圆点",
+      "kind": "material",
+      "category": "高级材料",
+      "group": "advanced",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "在 浩瀚组装台 4×4 材料区摆出 圆点 构型合成",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/advanced/i-bcf7a59bccf0"
+    },
+    {
+      "id": "繁星粒子模板-四象",
+      "name": "繁星粒子模板-四象",
+      "kind": "material",
+      "category": "高级材料",
+      "group": "advanced",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "在 浩瀚组装台 4×4 材料区摆出 四象 构型合成",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/advanced/i-613eda5e24eb"
+    },
+    {
+      "id": "琉璃星星凝晶-大烟雾",
+      "name": "琉璃星星凝晶-大烟雾",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-b780c7e42766"
+    },
+    {
+      "id": "琉璃星星凝晶-火焰",
+      "name": "琉璃星星凝晶-火焰",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-0b8d6e77a212"
+    },
+    {
+      "id": "琉璃星星凝晶-爆裂",
+      "name": "琉璃星星凝晶-爆裂",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-8f22c930c000"
+    },
+    {
+      "id": "琉璃星星凝晶-音符",
+      "name": "琉璃星星凝晶-音符",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-b66f7a1f3fa2"
+    },
+    {
+      "id": "琉璃星星凝晶-附魔打击",
+      "name": "琉璃星星凝晶-附魔打击",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-af0c574b8c6f"
+    },
+    {
+      "id": "琉璃星星凝晶-粒子效果",
+      "name": "琉璃星星凝晶-粒子效果",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-169e3a30e3d7"
+    },
+    {
+      "id": "琉璃星星凝晶-瞬间效果",
+      "name": "琉璃星星凝晶-瞬间效果",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-82e21de3ef1d"
+    },
+    {
+      "id": "琉璃星星凝晶-云朵",
+      "name": "琉璃星星凝晶-云朵",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-e1d2edec41bd"
+    },
+    {
+      "id": "琉璃星星凝晶-熔岩",
+      "name": "琉璃星星凝晶-熔岩",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-837691733fb0"
+    },
+    {
+      "id": "琉璃星星凝晶-附魔",
+      "name": "琉璃星星凝晶-附魔",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-7f1a52550bac"
+    },
+    {
+      "id": "琉璃星星凝晶-爱心",
+      "name": "琉璃星星凝晶-爱心",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-c6403358ec76"
+    },
+    {
+      "id": "琉璃星星凝晶-女巫",
+      "name": "琉璃星星凝晶-女巫",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-9b82a4093ee6"
+    },
+    {
+      "id": "琉璃星星凝晶-伤害指示",
+      "name": "琉璃星星凝晶-伤害指示",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-c2cd2ccb9989"
+    },
+    {
+      "id": "琉璃星星凝晶-龙之吐息",
+      "name": "琉璃星星凝晶-龙之吐息",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-ba2f6c6a594d"
+    },
+    {
+      "id": "琉璃星星凝晶-末地烛",
+      "name": "琉璃星星凝晶-末地烛",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-0e86dc72f2c9"
+    },
+    {
+      "id": "琉璃星星凝晶-不死图腾",
+      "name": "琉璃星星凝晶-不死图腾",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-d2e28d310d68"
+    },
+    {
+      "id": "琉璃星星凝晶-海豚",
+      "name": "琉璃星星凝晶-海豚",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-463f239f37b1"
+    },
+    {
+      "id": "琉璃星星凝晶-鹦鹉螺",
+      "name": "琉璃星星凝晶-鹦鹉螺",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-8db40ee4587f"
+    },
+    {
+      "id": "琉璃星星凝晶-落水",
+      "name": "琉璃星星凝晶-落水",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-d1faa00929ff"
+    },
+    {
+      "id": "琉璃星星凝晶-落岩",
+      "name": "琉璃星星凝晶-落岩",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-d1be6fa4d89a"
+    },
+    {
+      "id": "琉璃星星凝晶-灵魂",
+      "name": "琉璃星星凝晶-灵魂",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-66fac2f65ac5"
+    },
+    {
+      "id": "琉璃星星凝晶-灵魂火",
+      "name": "琉璃星星凝晶-灵魂火",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-15d0773b8318"
+    },
+    {
+      "id": "琉璃星星凝晶-电火花",
+      "name": "琉璃星星凝晶-电火花",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-4de631f55188"
+    },
+    {
+      "id": "琉璃星星凝晶-荧光",
+      "name": "琉璃星星凝晶-荧光",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-7eff357fde13"
+    },
+    {
+      "id": "琉璃星星凝晶-荧光鱿墨",
+      "name": "琉璃星星凝晶-荧光鱿墨",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-8aac016fc43d"
+    },
+    {
+      "id": "琉璃星星凝晶-涂蜡",
+      "name": "琉璃星星凝晶-涂蜡",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-5c587fa3df59"
+    },
+    {
+      "id": "琉璃星星凝晶-幽匿充能",
+      "name": "琉璃星星凝晶-幽匿充能",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-fee524e53496"
+    },
+    {
+      "id": "琉璃星星凝晶-蠹虫寄生",
+      "name": "琉璃星星凝晶-蠹虫寄生",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-5864a790b19f"
+    },
+    {
+      "id": "琉璃星星凝晶-蛛网",
+      "name": "琉璃星星凝晶-蛛网",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-4bebab2d5df9"
+    },
+    {
+      "id": "琉璃星星凝晶-灾厄生成",
+      "name": "琉璃星星凝晶-灾厄生成",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-5c7a63da083a"
+    },
+    {
+      "id": "琉璃星星凝晶-袭击之兆",
+      "name": "琉璃星星凝晶-袭击之兆",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-868e589da29e"
+    },
+    {
+      "id": "琉璃星星凝晶-微风",
+      "name": "琉璃星星凝晶-微风",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-ad5c0e915b03"
+    },
+    {
+      "id": "琉璃星星凝晶-试炼之兆",
+      "name": "琉璃星星凝晶-试炼之兆",
+      "kind": "material",
+      "category": "基础材料",
+      "group": "basic",
+      "icon": "item/knowledge_book",
+      "description": "",
+      "details": [],
+      "obtain": "",
+      "enchantments": [],
+      "glint": false,
+      "href": "/linsmagic/atlas/materials/basic/i-e521eb6f33ce"
+    },
+    {
       "id": "监守者遗触",
       "name": "监守者遗触",
       "kind": "material",
@@ -27923,7 +28460,7 @@
       "description": "在母体槽里养足了的陨晶",
       "details": [
         "在母体槽里养足了的陨晶",
-        "├ 放在 300 格以上的高空，5～12 分钟吸满宇宙能量 → 具能陨晶体",
+        "├ 放在 300 格以上的高空，5～12 分钟在它身周空气处结出具能陨晶体（本格保留，可反复结）",
         "└ 大量 AE 部件的基础材料"
       ],
       "obtain": "陨晶晶核放到陨晶母体槽正上方，8～16 分钟后长成；或开启陨石神秘方块获得",
@@ -27961,7 +28498,7 @@
         "├ 工作台：本物品 + 下界合金块 + 紫珀块 + 空灵结晶 → 1 个三相水晶导体",
         "└ 压印器 + 运算压印模板 → 运算电路板"
       ],
-      "obtain": "把陨晶体放在 300 格以上，5～12 分钟自动吸满宇宙能量",
+      "obtain": "把陨晶体放在 300 格以上，5～12 分钟在它身周 1 格的空气处结出（本格保留，可反复结）",
       "enchantments": [],
       "glint": true,
       "href": "/linsmagic/atlas/ae/items/i-0053dac155b0"
@@ -34684,7 +35221,7 @@
         "到位后获得速度IV持续3秒；甩过去会把当前速度清零，冷却8秒",
         "锚沉得下去，人也拉得过去"
       ],
-      "obtain": "配方合成：合金打捞钩 + 未受污染的纯净下界合金碎块×4",
+      "obtain": "配方合成：合金打捞钩 + 未受污染的纯净下界合金碎块×6",
       "enchantments": [],
       "glint": true,
       "href": "/linsmagic/atlas/items/accessories/i-a8ad30b10b7f"
@@ -35470,9 +36007,9 @@
       "category": "饰品",
       "group": "accessories",
       "icon": "item/amethyst_shard",
-      "description": "以狂欢之星压模的徽章，炸开的冲击不止一人",
+      "description": "以狂欢之星压模的徽章",
       "details": [
-        "以狂欢之星压模的徽章，炸开的冲击不止一人",
+        "以狂欢之星压模的徽章",
         "└ 放在快捷栏第 9 格生效：",
         "└ 释放炸压的那一击，身前 2.5 格内其它活物各吃这击伤害的 25%"
       ],
@@ -35624,7 +36161,7 @@
         "把噬魂魔焰关进血咒精魄牢笼里养着的狱焰",
         "└ 放在快捷栏第 8 格生效：",
         "└ 周身升腾的狱焰魂环，附带落地黑烟",
-        "└ 近战命中 20% 追加 8 点真实伤害并点燃目标 3 秒"
+        "└ 近战命中 20% 追加 2 点真实伤害并点燃目标 3 秒"
       ],
       "obtain": "配方合成：怨灵结晶×2 + 血咒精魄×2 + 噬魂魔焰护符",
       "enchantments": [],
@@ -36634,7 +37171,7 @@
       "details": [
         "置于第9格：火焰与岩浆的伤害归 0",
         "熔火金锭打的戒圈，着火与泡岩浆都不再掉血",
-        "只免这两样，被火烧着的木头与爆炸照吃"
+        "不会免除爆炸伤害"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36652,8 +37189,8 @@
       "details": [
         "置于第9格：火焰与岩浆的伤害归 0",
         "正着火或泡在岩浆里时，每秒回 1 点血",
-        "熔火金戒外面再箍四块熔火金锭，戒圈厚了一圈",
-        "只免这两样，爆炸与摔落照吃，着火状态本身还在"
+        "戒圈烫得能融化坚冰",
+        "不会免除爆炸伤害"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36671,7 +37208,7 @@
       "details": [
         "置于第9格：近战命中给目标挂燃烧 3 秒",
         "熔岩红宝石镶的戒面，四秒只能点着一次",
-        "烧不动本就抗火的家伙，那一下等于白给"
+        "对抗火生物无效"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36685,12 +37222,12 @@
       "category": "饰品",
       "group": "accessories",
       "icon": "item/netherite_scrap",
-      "description": "置于第9格：近战命中给目标挂燃烧 5 秒",
+      "description": "置于第9格：近战命中使得目标燃烧 5 秒",
       "details": [
-        "置于第9格：近战命中给目标挂燃烧 5 秒",
-        "两下只隔 2 秒；打正烧着的补 2 点真伤",
-        "燃火戒外圈又嵌四颗熔岩红宝石，戒面烫得握不住",
-        "烧不动本就抗火的家伙，那口真伤也跟着没了"
+        "置于第9格：近战命中使得目标燃烧 5 秒",
+        "若是击中已经着火的目标，额外对其造成 2 点真伤",
+        "戒面烫得握不住",
+        "对有抗火效果的生物无效（真伤会失效）"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36707,8 +37244,8 @@
       "description": "置于第9格：被打时给攻击者挂缓慢IV 2 秒",
       "details": [
         "置于第9格：被打时给攻击者挂缓慢IV 2 秒",
-        "霜蓝宝石磨的小戒，谁碰你一下自己先沉半步",
-        "只认有来头的伤，摔落与中毒找不到人，就不挂"
+        "霜蓝宝石磨的小戒",
+        "刺骨的寒意会拖住攻击者的双腿"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36722,12 +37259,11 @@
       "category": "饰品",
       "group": "accessories",
       "icon": "item/diamond",
-      "description": "置于第9格：被打时给攻击者挂缓慢V 3 秒",
+      "description": "置于第9格：受击时，攻击者获得缓慢V 3 秒",
       "details": [
-        "置于第9格：被打时给攻击者挂缓慢V 3 秒",
-        "同时给自己挂抗性提升II 3 秒",
-        "霜蓝戒外圈再嵌四颗霜蓝宝石，碰你的人先冻牢半步",
-        "只认有来头的伤，摔落与中毒找不到人，就不挂"
+        "置于第9格：受击时，攻击者获得缓慢V 3 秒",
+        "同时自己获得抗性提升II 3 秒",
+        "弱敌尊己"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36745,7 +37281,7 @@
       "details": [
         "置于第9格：泡在水里不再耗氧",
         "海蓝宝石嵌在戒圈里，下了水颜色更深",
-        "只在真泡着的时候挂水下呼吸，岸上看不出来"
+        "全自动水下呼吸"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36762,9 +37298,9 @@
       "description": "置于第9格：泡在水里不再耗氧",
       "details": [
         "置于第9格：泡在水里不再耗氧",
-        "泡着的时候每秒回 1 点血",
-        "海蓝戒外圈再箍四颗海蓝宝石，戒身压手却不发凉",
-        "回血只在水里算，上岸那一秒起就停"
+        "泡在水中的时候每秒回 1 点血",
+        "戒身压手却不发凉",
+        "回血只在水里生效"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36782,7 +37318,7 @@
       "details": [
         "置于第9格：挨打时 10% 往后闪开 6 格",
         "虚空紫晶的碎棱卡在戒圈上，闪的那一下先偏再退",
-        "落点要站得住，退路被堵死就不闪，伤害照吃"
+        "若退路被堵死则无法闪避"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36796,12 +37332,12 @@
       "category": "饰品",
       "group": "accessories",
       "icon": "item/ender_eye",
-      "description": "置于第9格：挨打时 15% 往后闪开 10 格",
+      "description": "置于第9格：受击时 15% 往后闪开 10 格",
       "details": [
-        "置于第9格：挨打时 15% 往后闪开 10 格",
-        "闪成的那一下隐身 3 秒",
-        "裂空戒外圈再嵌四颗虚空紫晶，挪走时拖一道残影",
-        "落点要站得住，退路被堵死就不闪，伤害照吃"
+        "置于第9格：受击时 15% 往后闪开 10 格",
+        "触发时隐身 3 秒",
+        "挪走时拖一道残影",
+        "无影无踪"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36819,7 +37355,7 @@
       "details": [
         "置于第9格：露天白天的近战额外 1 点真伤",
         "炎阳之玉磨的戒面，头顶不能有方块挡着",
-        "夜里与洞里都不算，护甲与抗性挡不住这一发"
+        "夜里洞里都不触发，真伤绕护甲"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36833,12 +37369,12 @@
       "category": "饰品",
       "group": "accessories",
       "icon": "item/nether_star",
-      "description": "置于第9格：露天白天的近战额外 2 点真伤",
+      "description": "置于第9格：白天时候，近战额外增加 2 点真伤",
       "details": [
-        "置于第9格：露天白天的近战额外 2 点真伤",
-        "夜里与洞里也补 1 点，只是不再挑地方",
-        "炎阳戒外圈再嵌四块炎阳之玉，戒面一直温着",
-        "白天那份要头顶到天没挡，护甲与抗性都拦不住"
+        "置于第9格：白天时候，近战额外增加 2 点真伤",
+        "非白天时，近战额外增加 1 点真伤",
+        "戒面飘渺的火有节奏地翻滚着",
+        "艳阳高照"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36855,8 +37391,8 @@
       "description": "主手右键：朝准星瞬移，最多 12 格",
       "details": [
         "主手右键：朝准星瞬移，最多 12 格",
-        "末影珍珠精粹封在戒面里，不像珍珠那样挨一下反冲",
-        "两头隔 20 秒，落点站不住就往后退着找"
+        "末影珍珠精粹封在戒面里",
+        "以奇特的方式绕过空间"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36874,7 +37410,7 @@
       "details": [
         "主手右键：朝准星瞬移，最多 20 格",
         "挪完之后 3 秒带速度I",
-        "瞬影戒外圈再封四份末影珍珠精粹，照样不反冲",
+        "照样不反冲",
         "两头隔 12 秒，落点站不住就往后退着找"
       ],
       "obtain": "",
@@ -36889,11 +37425,11 @@
       "category": "饰品",
       "group": "accessories",
       "icon": "item/feather",
-      "description": "主手右键：往准星方向蹬出去，两下隔 20 秒",
+      "description": "主手右键：往准星方向冲出去",
       "details": [
-        "主手右键：往准星方向蹬出去，两下隔 20 秒",
-        "风之翠晶做戒面，握紧能觉出一股托力，脚下带一点抬升",
-        "蹬出去撞墙也照样扣血，摔下来自己接住"
+        "主手右键：往准星方向冲出去",
+        "风之翠晶做戒面，握紧能觉出一股托力",
+        "它托起你的脚"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36911,7 +37447,7 @@
       "details": [
         "主手右键：往准星方向蹬出去，两下隔 10 秒",
         "蹬完 4 秒带缓落，接住往下那一段",
-        "风行戒外圈再镶四颗风之翠晶，托力比下位那枚更冲",
+        "托力比下位那枚更冲",
         "撞墙照样扣血，缓落不管水平那一段"
       ],
       "obtain": "",
@@ -36930,8 +37466,8 @@
       "details": [
         "置于第9格：火焰与岩浆的伤害归 0",
         "正着火或泡在岩浆里时，每秒回 2 点血",
-        "熔火重戒四角各压一颗熔火金锭，四边包四块金块",
-        "只免这两样，爆炸与摔落照吃，着火状态本身还在"
+        "整枚戒烫得发红",
+        "爆炸掀飞，着火照样噼啪响"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36949,7 +37485,7 @@
       "details": [
         "置于第9格：近战命中给目标挂燃烧 8 秒",
         "两下只隔 1 秒；打正烧着的补 3 点真伤",
-        "燃火重戒四角各嵌一颗熔岩红宝石，四边压四块岩浆块",
+        "戒面烧得发亮",
         "烧不动本就抗火的家伙，那口真伤也跟着没了"
       ],
       "obtain": "",
@@ -36968,8 +37504,8 @@
       "details": [
         "置于第9格：被打时给攻击者挂缓慢VI 4 秒",
         "同时给自己挂抗性提升II 4 秒",
-        "霜蓝重戒四角各嵌一颗霜蓝宝石，四边压四块青金石块",
-        "只认有来头的伤，摔落与中毒找不到人，就不挂"
+        "碰你的人先冻牢半步",
+        "摔落中毒找不到人，就不挂缓慢"
       ],
       "obtain": "",
       "enchantments": [],
@@ -36987,7 +37523,7 @@
       "details": [
         "置于第9格：泡在水里不再耗氧",
         "泡着的时候每秒回 2 点血",
-        "海蓝重戒四角各嵌一颗海蓝宝石，四边压四块海晶石砖",
+        "整枚戒泛着潮意",
         "回血只在水里算，上岸那一秒起就停"
       ],
       "obtain": "",
@@ -37006,7 +37542,7 @@
       "details": [
         "置于第9格：挨打时 20% 往后闪开 14 格",
         "闪成的那一下隐身 5 秒",
-        "裂空重戒四角各嵌一颗虚空紫晶，四边压四块黑曜石",
+        "戒面忽明忽暗",
         "落点要站得住，退路被堵死就不闪，伤害照吃"
       ],
       "obtain": "",
@@ -37025,7 +37561,7 @@
       "details": [
         "置于第9格：露天白天的近战额外 3 点真伤",
         "夜里与洞里也补 2 点，不再挑地方",
-        "炎阳重戒四角各嵌一块炎阳之玉，四边压四块荧石",
+        "戒面烧得发烫",
         "白天那份要头顶到天没挡，护甲与抗性都拦不住"
       ],
       "obtain": "",
@@ -37044,7 +37580,7 @@
       "details": [
         "主手右键：朝准星瞬移，最多 24 格",
         "挪完之后 5 秒带速度I",
-        "瞬影重戒四角各封一份末影珍珠精粹，四边压四颗末影珍珠",
+        "戒面微微发光",
         "两头隔 8 秒，落点站不住就往后退着找"
       ],
       "obtain": "",
@@ -37063,7 +37599,7 @@
       "details": [
         "主手右键：往准星方向蹬出去，两下隔 6 秒",
         "蹬完 6 秒带缓落，接住往下那一段",
-        "风行重戒四角各镶一颗风之翠晶，四边压四枚风弹",
+        "戒身缠著轻风",
         "撞墙照样扣血，缓落不管水平那一段"
       ],
       "obtain": "",
@@ -40298,19 +40834,6 @@
       "obtain": "",
       "glint": false,
       "href": "/linsmagic/atlas/vanilla/conduit"
-    },
-    {
-      "id": "minecraft:chain",
-      "name": "锁链",
-      "kind": "vanilla",
-      "category": "原版材料",
-      "group": "vanilla",
-      "icon": "item/chain",
-      "description": "Minecraft 原版材料。",
-      "details": [],
-      "obtain": "",
-      "glint": false,
-      "href": "/linsmagic/atlas/vanilla/chain"
     },
     {
       "id": "minecraft:comparator",
@@ -84244,7 +84767,7 @@
           "count": 1
         },
         {
-          "id": "minecraft:chain",
+          "id": "minecraft:iron_chain",
           "count": 1
         },
         {
@@ -84252,7 +84775,7 @@
           "count": 1
         },
         {
-          "id": "minecraft:chain",
+          "id": "minecraft:iron_chain",
           "count": 1
         },
         {
@@ -114067,7 +114590,7 @@
       "group": "processing",
       "href": "/linsmagic/atlas/recipes/processing/ae_charge_meteor",
       "guiOnly": false,
-      "note": "把陨晶体放在高度 300 以上的地方，5～12 分钟后吸满宇宙能量，变成具能陨晶体。"
+      "note": "把陨晶体放在高度 300 以上的地方，每次吸能需 5～12 分钟。吸能完成后在周围 1 格内的空气处结出一颗具能陨晶体，原有陨晶体保留。"
     }
   ],
   "structures": [
@@ -117903,8 +118426,8 @@
     ]
   },
   "stats": {
-    "items": 2151,
-    "vanilla": 344,
+    "items": 2189,
+    "vanilla": 343,
     "recipes": 1435,
     "structures": 37,
     "enchants": 267,
